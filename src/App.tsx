@@ -87,4 +87,4 @@ function Rest() {
     </section>
   );
 }
-export const App = () => <main><Viewer /><Gallery /><Plans /><Core /><Checks /><Rest /></main>;
+export const App = () => <main><Viewer />{RENDERS.length > 0 && <Gallery />}<Plans /><Core /><Checks /><Rest /></main>;

@@ -1,5 +1,6 @@
+declare const __STILLS__: string[];
 /** Path-traced stills, in the order of the brief. */
-export const RENDERS: { id: string; name: string; note: string; tall?: boolean }[] = [
+const ALL: { id: string; name: string; note: string; tall?: boolean }[] = [
   { id: 'facade-day', name: 'Front facade, day', note: 'A white-framed balcony floats over the entrance; the living room glazes both floors beside a stone blade.' },
   { id: 'facade-night', name: 'Front facade, night', note: 'Warm coves, uplit palms and the stair glowing behind the tall glass.' },
   { id: 'rear', name: 'Rear facade', note: 'Boundary wall cut away for the view. The bedrooms overhang the deck by 0.85 m for shade.' },
@@ -21,3 +22,4 @@ export const RENDERS: { id: string; name: string; note: string; tall?: boolean }
   { id: 'plan-upper', name: 'Second floor from above', note: 'Furnished, roof removed.', tall: true },
   { id: 'section', name: 'Cross-section', note: 'Stair, lift and void cut lengthwise, street on the right.' },
 ];
+export const RENDERS = ALL.filter((r) => __STILLS__.includes(r.id));
