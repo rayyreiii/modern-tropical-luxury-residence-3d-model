@@ -118,7 +118,7 @@ function dressing(k: Kit) {
   k.layer = 'u-slab'; for (const [x, y] of DOWN_G) { k.cyl('charcoal', x, y, LV.ceilG - 0.004, LV.ceilG + 0.001, 0.045, 0.045, 20); k.cyl('lamp', x, y, LV.ceilG - 0.006, LV.ceilG - 0.003, 0.03, 0.03, 16); }
   k.layer = 'roof'; for (const [x, y] of DOWN_U) { k.cyl('charcoal', x, y, LV.ceilU - 0.004, LV.ceilU + 0.001, 0.045, 0.045, 20); k.cyl('lamp', x, y, LV.ceilU - 0.006, LV.ceilU - 0.003, 0.03, 0.03, 16); }
   // plants
-  k.layer = 'g-furn'; pottedPlant(k, 2.55, 3.45, 0, 1.75, 1); pottedPlant(k, 3.4, 12.45 - 0.55, 0, 1.3, 2); k.layer = 'u-furn'; pottedPlant(k, 0.42, 10.0 + 0.2, U, 0.001 + 0.9, 3); pottedPlant(k, 7.5, 10.2, U, 1.5, 4);
+  k.layer = 'g-furn'; pottedPlant(k, 2.55, 3.45, 0, 1.75, 1, { y0: 0.26 }); pottedPlant(k, 3.4, 12.45 - 0.55, 0, 1.3, 2, { x0: 0.32 }); k.layer = 'u-furn'; pottedPlant(k, 0.42, 10.0 + 0.2, U, 0.9, 3, { x0: 0.25 }); pottedPlant(k, 7.5, 10.2, U, 1.5, 4, { x1: 0.33 });
 }
 export const DOWN_G: [number, number][] = [[1.1, 4.4], [1.1, 5.7], [2.7, 3.7], [2.7, 5.4], [3.75, 7.2], [3.75, 8.8], [6.65, 9.1], [6.65, 10.4], [6.65, 11.7], [4.0, 10.3], [4.0, 11.9], [1.3, 7.1], [0.65, 8.9], [2.2, 8.5], [2.4, 10.4], [2.4, 12.0]];
 export const DOWN_U: [number, number][] = [[2.9, 3.3], [2.9, 5.5], [1.0, 3.0], [1.0, 5.7], [0.65, 7.0], [1.9, 7.4], [3.4, 7.4], [1.6, 9.9], [3.6, 9.5], [5.4, 9.7], [7.2, 9.7], [2.0, 11.6], [1.2, 13.2], [6.0, 11.6], [6.8, 13.2], [3.95, 11.6], [3.95, 13.2]];
